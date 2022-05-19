@@ -5,6 +5,11 @@ python with pyqt, scipy/numpy, matplotlib, numba
 git clone git@github.com:tardini/pyrekin.git
 ### Execution
 ./pyrekin.py
+# GUI layout
+![](https://github.com/tardini/pyrekin/blob/master/rekin_reac.png)
+![](https://github.com/tardini/pyrekin/blob/master/rekin_cross.png)
+![](https://github.com/tardini/pyrekin/blob/master/rekin_scat.png)
+![](https://github.com/tardini/pyrekin/blob/master/rekin_spec.png)
 ## Menu File->
 Reactivity
 Cross-sections
@@ -22,6 +27,10 @@ Save setup (to xml)
 
 # Graphic output
 Reactivity
+![](https://github.com/tardini/pyrekin/blob/master/rekin_out_reac.png)
 Cross-sections
+![](https://github.com/tardini/pyrekin/blob/master/rekin_out_cross.png)
 Kinematics
+![](https://github.com/tardini/pyrekin/blob/master/rekin_out_kine.png)
 Spectra
+![](https://github.com/tardini/pyrekin/blob/master/rekin_out_spec.png)
