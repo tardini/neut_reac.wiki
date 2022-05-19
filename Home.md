@@ -1,26 +1,38 @@
 # PYREKIN
-### Requisites
-python with pyqt, scipy/numpy, matplotlib, numba
-### Source installation
-git clone git@github.com:tardini/pyrekin.git
-### Execution
-./pyrekin.py
+
+## Requisites
+
+`python` with `pyqt, scipy/numpy, matplotlib, numba`
+
+## Source installation
+
+`git clone git@github.com:tardini/pyrekin.git`
+
+## Execution
+
+`./pyrekin.py`
+
 # GUI layout
 ![](https://github.com/tardini/pyrekin/blob/master/rekin_reac.png)
 ![](https://github.com/tardini/pyrekin/blob/master/rekin_cross.png)
 ![](https://github.com/tardini/pyrekin/blob/master/rekin_scat.png)
 ![](https://github.com/tardini/pyrekin/blob/master/rekin_spec.png)
 
-## Menu File->
-Reactivity
-Cross-sections
-Kinematics
-Spectra
-Exit
-## Menu Setup->
-Load setup (from xml)
-Save setup (to xml)
+## Menu `File`->
+
+`Reactivity`
+`Cross-sections`
+`Kinematics`
+`Spectra`
+`Exit`
+
+## Menu `Setup`->
+
+`Load setup` (from xml)
+`Save setup` (to xml)
+
 ## GUI tabs
+
 ### Reactivities
 ### Cross-sections
 ### Scattering kinematics
