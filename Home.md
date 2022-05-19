@@ -28,14 +28,14 @@ Save setup (to xml)
 
 # Graphic output
 
-Reactivity
+## Reactivity
 ![](https://github.com/tardini/pyrekin/blob/master/rekin_out_reac.png)
 
-Cross-sections
+## Cross-sections
 ![](https://github.com/tardini/pyrekin/blob/master/rekin_out_cross.png)
 
-Kinematics
+## Kinematics
 ![](https://github.com/tardini/pyrekin/blob/master/rekin_out_kine.png)
 
-Spectra
+## Spectra
 ![](https://github.com/tardini/pyrekin/blob/master/rekin_out_spec.png)
