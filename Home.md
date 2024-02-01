@@ -2,15 +2,15 @@
 
 ## Requisites
 
-`python` with `pyqt, scipy/numpy, matplotlib, numba`
+`python` with `pyqt, scipy/numpy, matplotlib, json, numba`
 
 ## Source installation
 
-`git clone git@github.com:tardini/pyrekin.git`
+`git clone git@github.com:tardini/neut_reac.git`
 
 ## Execution
 
-`./pyrekin.py`
+`./neut_reac.py`
 
 # GUI layout
 ![](https://github.com/tardini/pyrekin/blob/master/rekin_reac.png)
