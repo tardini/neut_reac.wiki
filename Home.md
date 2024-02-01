@@ -1,4 +1,4 @@
-# PYREKIN
+# NEUT_REAC
 
 ## Requisites
 
@@ -13,10 +13,6 @@
 `./neut_reac.py`
 
 # GUI layout
-![](https://github.com/tardini/pyrekin/blob/master/rekin_reac.png)
-![](https://github.com/tardini/pyrekin/blob/master/rekin_cross.png)
-![](https://github.com/tardini/pyrekin/blob/master/rekin_scat.png)
-![](https://github.com/tardini/pyrekin/blob/master/rekin_spec.png)
 
 ## Menu `File`->
 
@@ -35,21 +31,23 @@
 ## GUI tabs
 
 ### Reactivities
-![rekin_reac](https://github.com/tardini/neut_reac/assets/7166730/aaeef31f-f1a1-4d43-8405-06fc072e4c39)
+![nr_reac](https://github.com/tardini/neut_reac/assets/7166730/28d32351-7d1f-47a9-9b5c-d2ae1daf230d)
 ### Cross-sections
+![nr_cross](https://github.com/tardini/neut_reac/assets/7166730/a0c74012-e431-47ac-84bf-789bb46d28de)
 ### Scattering kinematics
-![rekin_scat](https://github.com/tardini/neut_reac/assets/7166730/81071687-3b83-4d67-a81e-3fbf4daac1dc)
+![nr_scat](https://github.com/tardini/neut_reac/assets/7166730/1a688fba-6710-4102-9a62-fc306621d588)
 ### Neutron spectra
-![rekin_spec](https://github.com/tardini/neut_reac/assets/7166730/90a94acd-e6da-4e08-a1e6-7aaee0c039a6)
+![nr_spec](https://github.com/tardini/neut_reac/assets/7166730/4c44450b-7139-468a-b7da-e703c3aaefb7)
 ### Detector+collimator cone-of-sight
+![nr_los](https://github.com/tardini/neut_reac/assets/7166730/c4f52497-b60e-4153-b0d1-eae3cc18b408)
 
 # Graphic output
 
 ## Reactivity
-![rekin_out_reac](https://github.com/tardini/neut_reac/assets/7166730/065dda74-7416-4c75-a089-0b6edc61dcc4)
+![nr_out_reac](https://github.com/tardini/neut_reac/assets/7166730/ec20a98e-1ebe-4132-814d-8e66122a4029)
 
 ## Cross-sections
-![rekin_out_cross](https://github.com/tardini/neut_reac/assets/7166730/2ff0ae6c-3ee2-49fe-baf2-76849463adde)
+![nr_out_cross](https://github.com/tardini/neut_reac/assets/7166730/cd72ed63-4736-4298-966b-5c6987cf14da)
 
 ## Kinematics
 ![rekin_out_kine](https://github.com/tardini/neut_reac/assets/7166730/ee487042-4572-494a-a71e-c9154e34b8e0)
@@ -58,3 +56,4 @@
 ![rekin_out_spec](https://github.com/tardini/neut_reac/assets/7166730/b0c344c2-da3d-4a50-a7cc-714a3171361b)
 
 ## Detector LoS
+![nr_out_los](https://github.com/tardini/neut_reac/assets/7166730/833b9b17-ece6-405b-9be3-eb070bb88846)
