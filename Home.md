@@ -45,7 +45,11 @@
 ![nr_dress](https://github.com/tardini/neut_reac/assets/7166730/abc9733b-7e4a-4549-8c88-673495d2957f)
 
 ### Detector+collimator cone-of-sight
-![nr_los](https://github.com/tardini/neut_reac/assets/7166730/c4f52497-b60e-4153-b0d1-eae3cc18b408)
+![nr_los](https://github.com/tardini/neut_reac/assets/7166730/3403d876-67fa-457b-81c1-be4e2afd74d5)
+
+### NRESP
+![nr_nresp](https://github.com/tardini/neut_reac/assets/7166730/e826bf46-5177-4c76-b339-c8a3efab9fc7)
+
 
 # Graphic output
 
