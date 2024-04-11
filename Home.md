@@ -49,7 +49,7 @@
 ## Cross-sections
 ![nr_out_cross](https://github.com/tardini/neut_reac/assets/7166730/cd72ed63-4736-4298-966b-5c6987cf14da)
 
-## Kinematics
+## Response matrix
 ![rekin_out_kine](https://github.com/tardini/neut_reac/assets/7166730/ee487042-4572-494a-a71e-c9154e34b8e0)
 
 ## Spectra
@@ -57,3 +57,5 @@
 
 ## Detector LoS
 ![nr_out_los](https://github.com/tardini/neut_reac/assets/7166730/833b9b17-ece6-405b-9be3-eb070bb88846)
+
+## NRESP
