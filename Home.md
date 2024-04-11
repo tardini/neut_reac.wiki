@@ -1,3 +1,17 @@
+![nr_reac](https://github.com/tardini/neut_reac/assets/7166730/00c4f899-3180-43e0-9ab6-76892c2502b1)
+![nr_cs](https://github.com/tardini/neut_reac/assets/7166730/ad36401f-9510-4722-90e1-e9f5bfef5101)
+![nr_rm](https://github.com/tardini/neut_reac/assets/7166730/28bc422c-33f4-4d83-be68-05625878c8ed)
+![nr_dress](https://github.com/tardini/neut_reac/assets/7166730/abc9733b-7e4a-4549-8c88-673495d2957f)
+![nr_los](https://github.com/tardini/neut_reac/assets/7166730/8dc070b5-515b-4665-b26e-238cb7aae28f)
+![nr_nresp](https://github.com/tardini/neut_reac/assets/7166730/ecd55bed-f380-4a79-9cb6-5dc1138b129b)
+
+![nro_reac](https://github.com/tardini/neut_reac/assets/7166730/f82d4d49-1a08-493e-8740-de930889afd2)
+![nro_cs](https://github.com/tardini/neut_reac/assets/7166730/422c1e14-eb16-42f2-9779-1f7aa97f3e61)
+![nro_rm](https://github.com/tardini/neut_reac/assets/7166730/062a8e8f-b6ea-466b-803d-519cf8ffd42a)
+![nro_spec](https://github.com/tardini/neut_reac/assets/7166730/2e3dcf16-a83a-4a10-ba18-29db64101a0e)
+![nro_los](https://github.com/tardini/neut_reac/assets/7166730/ad26711f-e266-439d-a645-66e29211a1e5)
+![nro_nresp](https://github.com/tardini/neut_reac/assets/7166730/680f8e74-20a0-439a-87a8-29a96d1d9111)
+
 # NEUT_REAC
 
 ## Requisites
@@ -31,31 +45,32 @@
 ## GUI tabs
 
 ### Reactivities
-![nr_reac](https://github.com/tardini/neut_reac/assets/7166730/28d32351-7d1f-47a9-9b5c-d2ae1daf230d)
+![nr_reac](https://github.com/tardini/neut_reac/assets/7166730/00c4f899-3180-43e0-9ab6-76892c2502b1)
 ### Cross-sections
-![nr_cross](https://github.com/tardini/neut_reac/assets/7166730/a0c74012-e431-47ac-84bf-789bb46d28de)
-### Scattering kinematics
-![nr_scat](https://github.com/tardini/neut_reac/assets/7166730/1a688fba-6710-4102-9a62-fc306621d588)
+![nr_cs](https://github.com/tardini/neut_reac/assets/7166730/ad36401f-9510-4722-90e1-e9f5bfef5101)
+### Response matrix
+![nr_rm](https://github.com/tardini/neut_reac/assets/7166730/28bc422c-33f4-4d83-be68-05625878c8ed)
 ### Neutron spectra
-![nr_spec](https://github.com/tardini/neut_reac/assets/7166730/4c44450b-7139-468a-b7da-e703c3aaefb7)
+![nr_dress](https://github.com/tardini/neut_reac/assets/7166730/abc9733b-7e4a-4549-8c88-673495d2957f)
 ### Detector+collimator cone-of-sight
 ![nr_los](https://github.com/tardini/neut_reac/assets/7166730/c4f52497-b60e-4153-b0d1-eae3cc18b408)
 
 # Graphic output
 
 ## Reactivity
-![nr_out_reac](https://github.com/tardini/neut_reac/assets/7166730/ec20a98e-1ebe-4132-814d-8e66122a4029)
+![nro_reac](https://github.com/tardini/neut_reac/assets/7166730/f82d4d49-1a08-493e-8740-de930889afd2)
 
 ## Cross-sections
-![nr_out_cross](https://github.com/tardini/neut_reac/assets/7166730/cd72ed63-4736-4298-966b-5c6987cf14da)
+![nro_cs](https://github.com/tardini/neut_reac/assets/7166730/422c1e14-eb16-42f2-9779-1f7aa97f3e61)
 
 ## Response matrix
 ![rekin_out_kine](https://github.com/tardini/neut_reac/assets/7166730/ee487042-4572-494a-a71e-c9154e34b8e0)
 
 ## Spectra
-![rekin_out_spec](https://github.com/tardini/neut_reac/assets/7166730/b0c344c2-da3d-4a50-a7cc-714a3171361b)
+![nro_spec](https://github.com/tardini/neut_reac/assets/7166730/2e3dcf16-a83a-4a10-ba18-29db64101a0e)
 
 ## Detector LoS
-![nr_out_los](https://github.com/tardini/neut_reac/assets/7166730/833b9b17-ece6-405b-9be3-eb070bb88846)
+![nro_los](https://github.com/tardini/neut_reac/assets/7166730/ad26711f-e266-439d-a645-66e29211a1e5)
 
 ## NRESP
+![nro_nresp](https://github.com/tardini/neut_reac/assets/7166730/680f8e74-20a0-439a-87a8-29a96d1d9111)
