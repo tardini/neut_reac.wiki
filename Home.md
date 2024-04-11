@@ -19,9 +19,9 @@
 
 `Reactivity`
 `Cross-sections`
-`Response`
+`Response Matrix`
 `Spectra`
-`Detector LOS`
+`Line-of-Sight`
 `NRESP`
 `Exit`
 
@@ -50,13 +50,13 @@
 # Graphic output
 
 ## Reactivity
-![nro_reac](https://github.com/tardini/neut_reac/assets/7166730/f82d4d49-1a08-493e-8740-de930889afd2)
+![nro_reac](https://github.com/tardini/neut_reac/assets/7166730/80952016-fded-47cf-a21f-9f590f30ec51)
 
 ## Cross-sections
 ![nro_cs](https://github.com/tardini/neut_reac/assets/7166730/422c1e14-eb16-42f2-9779-1f7aa97f3e61)
 
 ## Response matrix
-![rekin_out_kine](https://github.com/tardini/neut_reac/assets/7166730/ee487042-4572-494a-a71e-c9154e34b8e0)
+![nro_rm](https://github.com/tardini/neut_reac/assets/7166730/d5405e40-5dff-4785-812d-ea900a44e1ee)
 
 ## Spectra
 ![nro_dress](https://github.com/tardini/neut_reac/assets/7166730/7d4bb866-7819-4ba7-b8ec-c41fba55b278)
