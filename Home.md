@@ -16,7 +16,7 @@
 # GUI layout
 
 ## Menu `File`->
-
+For executing the different modules, unroll the `File` menu and click <br />
 `Reactivity`
 `Cross-sections`
 `Response Matrix`
@@ -24,6 +24,14 @@
 `Line-of-Sight`
 `NRESP`
 `Exit`
+<br/><br/>
+or click on the icon-buttons in the toolbar. From left: <br>
+1-View reactivities for several reactions<br>
+2-View cross-sections for several reactions<br>
+3-Visualise/broaden a detector's Response Matrix<br>
+4-Calculate DRESS spectra<br>
+5-View/store Line-of-Sight geometry<br>
+6-NRESP calculation
 
 ## Menu `Setup`->
 
