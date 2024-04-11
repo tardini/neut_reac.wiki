@@ -3,7 +3,7 @@
 
 ## Requisites
 
-`python` with `pyqt, scipy/numpy, matplotlib, json, numba`
+`python` with `pyqt, scipy/numpy, matplotlib, multiprocess, json, numba`
 
 ## Source installation
 
@@ -19,9 +19,10 @@
 
 `Reactivity`
 `Cross-sections`
-`Kinematics`
+`Response`
 `Spectra`
 `Detector LOS`
+`NRESP`
 `Exit`
 
 ## Menu `Setup`->
@@ -33,13 +34,16 @@
 
 ### Reactivities
 ![nr_reac](https://github.com/tardini/neut_reac/assets/7166730/00c4f899-3180-43e0-9ab6-76892c2502b1)
+
 ### Cross-sections
 ![nr_cs](https://github.com/tardini/neut_reac/assets/7166730/3f3abbaf-6600-40f5-a565-c85aecf514e8)
 
 ### Response matrix
 ![nr_rm](https://github.com/tardini/neut_reac/assets/7166730/28bc422c-33f4-4d83-be68-05625878c8ed)
+
 ### Neutron spectra
 ![nr_dress](https://github.com/tardini/neut_reac/assets/7166730/abc9733b-7e4a-4549-8c88-673495d2957f)
+
 ### Detector+collimator cone-of-sight
 ![nr_los](https://github.com/tardini/neut_reac/assets/7166730/c4f52497-b60e-4153-b0d1-eae3cc18b408)
 
